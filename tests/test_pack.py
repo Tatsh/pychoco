@@ -54,7 +54,7 @@ class FakeRoot:
     class FakeTag:
         text: str
 
-    def find(self, tag_name: str) -> FakeTag:  # ruff:ignore[no-self-use]
+    def find(self, tag_name: str) -> FakeTag:  # ruff:ignore[unused-self]
         if tag_name == NUSPEC_FIELD_ID:
             return FakeRoot.FakeTag('okay-name')
         if tag_name == NUSPEC_FIELD_VERSION:
